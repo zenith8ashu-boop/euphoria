@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 18px;
+    overflow-x: hidden;
+
+    background: #100b24;
+    color: #ffffff;
+
+    font-family: 'DM Sans', sans-serif;
+    position: relative;
+}
+
+/* Background Glow */
+
+.glow {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    filter: blur(110px);
+    opacity: 0.5;
+    pointer-events: none;
+    animation: floating 7s infinite alternate ease-in-out;
+}
+
+.glow-one {
+    background: #8838ff;
+    top: -100px;
+    left: -100px;
+}
+
+.glow-two {
+    background: #087dff;
+    bottom: -100px;
+    right: -100px;
+    animation-delay: 2s;
+}
+
+@keyframes floating {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(40px, 50px);
+    }
+}
+
+/* Main Card */
+
+.container {
+    width: 100%;
+    max-width: 460px;
+
+    padding: 45px 35px 30px;
+
+    position: relative;
+    z-index: 2;
+
+    background: rgba(255, 255, 255, 0.055);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 25px;
+
+    box-shadow:
+        0 20px 70px rgba(0, 0, 0, 0.35),
+        0 0 40px rgba(135, 60, 255, 0.08);
+
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Top Label */
+
+.top-label {
+    text-align: center;
+    color: #c5a5ff;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    margin-bottom: 45px;
+}
+
+/* Main Content */
+
+.main-content {
+    text-align: center;
+}
+
+.welcome-text {
+    color: #bba1ff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 10vw, 52px);
+    line-height: 1.15;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+h1 span {
+    background: linear-gradient(
+        90deg,
+        #c18aff,
+        #75baff,
+        #f0a5e9
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.description {
+    max-width: 320px;
+    margin: 0 auto 35px;
+
+    color: #b8b2c9;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Form */
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    color: #c9b4ff;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 17px 18px;
+
+    border: 1px solid rgba(188, 147, 255, 0.3);
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.055);
+
+    color: #ffffff;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #777187;
+}
+
+input:focus {
+    border-color: #b17aff;
+
+    box-shadow:
+        0 0 0 3px rgba(177, 122, 255, 0.1),
+        0 0 20px rgba(177, 122, 255, 0.15);
+}
+
+/* Continue Button */
+
+button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 17px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(
+        110deg,
+        #873cff,
+        #477dff,
+        #b04dff
+    );
+
+    background-size: 200% 200%;
+
+    color: white;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+    transition: 0.35s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+button:hover {
+    background-position: 100% 50%;
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 8px 25px rgba(135, 60, 255, 0.35);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.arrow {
+    font-size: 19px;
+}
+
+/* Footer */
+
+.event-date {
+    margin-top: 38px;
+
+    text-align: center;
+
+    color: #bda2f6;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.event-date span {
+    color: #7b63b5;
+    padding: 0 8px;
+}
+
+.designer {
+    margin-top: 25px;
+
+    text-align: center;
+
+    color: #77718a;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.designer span {
+    color: #ff8acb;
+}
+
+.designer strong {
+    color: #c5a5ff;
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 38px 24px 27px;
+    }
+
+    .top-label {
+        margin-bottom: 38px;
+    }
+
+    .description {
+        font-size: 13px;
+    }
+
+}

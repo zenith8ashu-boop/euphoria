@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px 18px;
+  background: #100b24;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.glow {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.35;
+  z-index: -1;
+}
+
+.glow-one {
+  background: #8b5cf6;
+  top: -100px;
+  left: -100px;
+}
+
+.glow-two {
+  background: #ec4899;
+  bottom: -100px;
+  right: -100px;
+}
+
+.reveal-container {
+  width: 100%;
+  max-width: 650px;
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+.eyebrow {
+  color: #c4b5fd;
+  letter-spacing: 3px;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 7vw, 55px);
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+h1 span {
+  color: #d8b4fe;
+}
+
+.subtitle {
+  color: #c4bfd5;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+.poster-frame {
+  padding: 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(216, 180, 254, 0.4);
+  box-shadow: 0 0 40px rgba(139, 92, 246, 0.25);
+  animation: posterReveal 1.2s ease both;
+}
+
+.poster-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.bottom-message {
+  margin-top: 25px;
+  color: #e9d5ff;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: 45px;
+  color: #a9a0bd;
+  font-size: 12px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes posterReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
